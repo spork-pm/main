@@ -1,16 +1,16 @@
 {
-    "version": "2.1.0",
+    "version": "2.1.1",
     "description": "The fast & easy way to keep source files tidy",
     "homepage": "https://tidy.lukeed.com/",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/lukeed/tidy/releases/download/v2.1.0/tidy-aarch64-apple-darwin.tar.gz",
-            "hash": "sha256:b4c59b82df3016634d2c20f6d165884d570d42555ced7cf1bc3e7000079d3aac"
+            "url": "https://github.com/lukeed/tidy/releases/download/v2.1.1/tidy-aarch64-apple-darwin.tar.gz",
+            "hash": "sha256:c6e1143e9d8823b866652f7b9f1284cc3ce837e58835877691a19410db31c343"
         },
         "x86_64": {
-            "url": "https://github.com/lukeed/tidy/releases/download/v2.1.0/tidy-x86_64-apple-darwin.tar.gz",
-            "hash": "sha256:83639e40f81751ecb3d8be7aba9b2bb813fbd3598327bd0a092a2a2937d1405d"
+            "url": "https://github.com/lukeed/tidy/releases/download/v2.1.1/tidy-x86_64-apple-darwin.tar.gz",
+            "hash": "sha256:1fb62842449449f7935a6a36de5da243b148c1bbbc416d85a5aebd818ba2a2f2"
         }
     },
     "bin": "tidy",
