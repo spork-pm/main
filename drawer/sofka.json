@@ -1,5 +1,5 @@
 {
-    "version": "0.40.0",
+    "version": "0.41.0",
     "description": "A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.",
     "homepage": "https://sofka.rs",
     "license": [
@@ -8,12 +8,12 @@
     ],
     "architecture": {
         "arm64": {
-            "url": "https://github.com/nklmilojevic/sofka/releases/download/v0.40.0/sofka-v0.40.0-aarch64-apple-darwin.tar.gz",
-            "hash": "sha256:8790af1eef323162b17e31dc21a258eb0b7d8a8bf4d3a6d97288f28cfffb6732"
+            "url": "https://github.com/nklmilojevic/sofka/releases/download/v0.41.0/sofka-v0.41.0-aarch64-apple-darwin.tar.gz",
+            "hash": "sha256:b41c583d29c991695e2eed2cf6a994c5627ba615a42edb81583472efabc57099"
         },
         "x86_64": {
-            "url": "https://github.com/nklmilojevic/sofka/releases/download/v0.40.0/sofka-v0.40.0-x86_64-apple-darwin.tar.gz",
-            "hash": "sha256:278490c283ce0201382203a4604df29a1eb7b7267a9f93b45d7025bf1b0f2bc1"
+            "url": "https://github.com/nklmilojevic/sofka/releases/download/v0.41.0/sofka-v0.41.0-x86_64-apple-darwin.tar.gz",
+            "hash": "sha256:c1d8c600e3048d40cf5398f487f7e15d0c8ab44dd676b1c7cae5aad801e8812c"
         }
     },
     "bin": "sofka",
