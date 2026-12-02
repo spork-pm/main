@@ -1,16 +1,16 @@
 {
-    "version": "3.15.2-20261124",
+    "version": "3.15.2-20261201",
     "description": "A programming language that lets you work quickly and integrate systems more effectively",
     "homepage": "https://www.python.org",
     "license": "PSF-2.0",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.15.2+20261124-aarch64-apple-darwin-install_only.tar.gz",
-            "hash": "sha256:ca5a25ce351817d7c6fcc7c2f2c327ec28c540f728d2a5c8b4e380ed92c68936"
+            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.15.2+20261201-aarch64-apple-darwin-install_only.tar.gz",
+            "hash": "sha256:f29fe3f13c4f939806e1c28bf3da86068b91c93f5dc9c27811cda8371d43f354"
         },
         "x86_64": {
-            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.15.2+20261124-x86_64-apple-darwin-install_only.tar.gz",
-            "hash": "sha256:3b02a3d29d7ca1260228b644a04c19ee1e22d26e69133365db8b94ebacfef4b7"
+            "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.15.2+20261201-x86_64-apple-darwin-install_only.tar.gz",
+            "hash": "sha256:805c76fab7b344179da0c77f8ce8fd9f95a774f0dc5de4178c12d50d667290bc"
         }
     },
     "extract_dir": "python",
