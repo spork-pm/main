@@ -1,16 +1,16 @@
 {
-    "version": "1.17.2",
+    "version": "1.17.3",
     "description": "Create and manage infrastructure as code using simple declarative configuration files",
     "homepage": "https://www.terraform.io",
     "license": "BUSL-1.1",
     "architecture": {
         "arm64": {
-            "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_darwin_arm64.zip",
-            "hash": "sha256:da0c7ef278a911347862758e7573a5907365e66485c2637cf5c217c5e227992e"
+            "url": "https://releases.hashicorp.com/terraform/1.17.3/terraform_1.17.3_darwin_arm64.zip",
+            "hash": "sha256:1ec818694f4905a016f34daf131ea6e8a058d1c8fb031eca3b63a19d1f22d184"
         },
         "x86_64": {
-            "url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_darwin_amd64.zip",
-            "hash": "sha256:66b472dcc36cf770d83757ed4d002c476174842c05c68637b40a7e99519cf3e1"
+            "url": "https://releases.hashicorp.com/terraform/1.17.3/terraform_1.17.3_darwin_amd64.zip",
+            "hash": "sha256:f5dc415ff9368b0856f3c97c90191bf4715f9f9cfcbd6e9c9926515cd1f9f2c4"
         }
     },
     "bin": "terraform",
