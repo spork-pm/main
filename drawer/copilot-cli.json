@@ -1,0 +1,30 @@
+{
+    "version": "1.0.120",
+    "description": "Brings the power of Copilot coding agent directly to your terminal",
+    "homepage": "https://github.com/features/copilot/cli",
+    "license": "Proprietary",
+    "architecture": {
+        "arm64": {
+            "url": "https://github.com/github/copilot-cli/releases/download/v1.0.120/copilot-darwin-arm64.tar.gz",
+            "hash": "sha256:8e50fb20a0007b4a07267c1971a04e8823ee34d6074f4935c2489eb99a2e712e"
+        },
+        "x86_64": {
+            "url": "https://github.com/github/copilot-cli/releases/download/v1.0.120/copilot-darwin-x64.tar.gz",
+            "hash": "sha256:fcaf3ff6683799c319ddbd7ab654d393ef8fe074c324aeecbc9be181de210f20"
+        }
+    },
+    "bin": "copilot",
+    "checkver": {
+        "github": "github/copilot-cli"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/github/copilot-cli/releases/download/v$version/copilot-darwin-arm64.tar.gz"
+            },
+            "x86_64": {
+                "url": "https://github.com/github/copilot-cli/releases/download/v$version/copilot-darwin-x64.tar.gz"
+            }
+        }
+    }
+}
