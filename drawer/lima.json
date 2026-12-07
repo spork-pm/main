@@ -1,16 +1,16 @@
 {
-    "version": "2.3.0",
+    "version": "2.3.1",
     "description": "Linux virtual machines, with automatic file sharing and port forwarding",
     "homepage": "https://github.com/lima-vm/lima",
     "license": "Apache-2.0",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-2.3.0-Darwin-arm64.tar.gz",
-            "hash": "sha256:b7af444bd8f91d3c307477e562f2cf3bd7595d62b9429185e4fa841563578cfc"
+            "url": "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Darwin-arm64.tar.gz",
+            "hash": "sha256:79d2b6c357cfd1c4a93ead440d7f545c5b5e159d1c2090c4a2b418cfa4198bc1"
         },
         "x86_64": {
-            "url": "https://github.com/lima-vm/lima/releases/download/v2.3.0/lima-2.3.0-Darwin-x86_64.tar.gz",
-            "hash": "sha256:d58bc7d6b8158d638720d8c8fdb17eb58527dfead6a29a5b60f48a35ee4a65a6"
+            "url": "https://github.com/lima-vm/lima/releases/download/v2.3.1/lima-2.3.1-Darwin-x86_64.tar.gz",
+            "hash": "sha256:56a2c9f6a78267d333ebd48da3e254898dc5dce81eb16757e8908404de909baf"
         }
     },
     "bin": [
