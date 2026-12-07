@@ -1,0 +1,34 @@
+{
+  "version": "0.3.0",
+  "description": "A fast and minimal modal text editor",
+  "homepage": "https://mitos.computer/",
+  "license": "MPL-2.0",
+  "architecture": {
+    "arm64": {
+      "url": "https://github.com/mitos-editor/mitos/releases/download/v0.3.0/mitos-v0.3.0-aarch64-macos.tar.xz",
+      "hash": "sha256:ffccc63817e65f52e0e5ef7e3592adf38411fd365c600b816580f8d92b1311a9",
+      "extract_dir": "mitos-v0.3.0-aarch64-macos"
+    },
+    "x86_64": {
+      "url": "https://github.com/mitos-editor/mitos/releases/download/v0.3.0/mitos-v0.3.0-x86_64-macos.tar.xz",
+      "hash": "sha256:c053ff8057597ca0d5a01bc9b8fa889fb8c8f6c806a68ceb7e294f54139d2978",
+      "extract_dir": "mitos-v0.3.0-x86_64-macos"
+    }
+  },
+  "bin": "ms",
+  "checkver": {
+    "github": "mitos-editor/mitos"
+  },
+  "autoupdate": {
+    "architecture": {
+      "arm64": {
+        "url": "https://github.com/mitos-editor/mitos/releases/download/v$version/mitos-v$version-aarch64-macos.tar.xz",
+        "extract_dir": "mitos-v$version-aarch64-macos"
+      },
+      "x86_64": {
+        "url": "https://github.com/mitos-editor/mitos/releases/download/v$version/mitos-v$version-x86_64-macos.tar.xz",
+        "extract_dir": "mitos-v$version-x86_64-macos"
+      }
+    }
+  }
+}
