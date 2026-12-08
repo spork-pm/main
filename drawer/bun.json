@@ -2,6 +2,7 @@
     "version": "1.4.5",
     "homepage": "https://bun.sh/",
     "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager -- all in one",
+    "license": "MIT",
     "architecture": {
         "arm64": {
             "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-aarch64.zip",
