@@ -1,26 +1,26 @@
 {
-    "version": "2.94.0",
+    "version": "2.94.1",
     "description": "A cross-platform command-line tool to connect to Azure and execute administrative commands on Azure resources",
     "homepage": "https://aka.ms/cli",
     "license": "MIT",
     "architecture": {
         "arm64": {
             "url": [
-                "https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0-macos-arm64.tar.gz",
+                "https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-macos-arm64.tar.gz",
                 "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.14.10+20261026-aarch64-apple-darwin-install_only.tar.gz"
             ],
             "hash": [
-                "sha256:c11cd80b00dac743555a0b10774216895ddb797d5aa2986a425bfd6ec985d2ae",
+                "sha256:e2cdfe5e6bad8d9bfdd801e80d54c33e4e56d53c9412b9ffc139b6ac6cf0051f",
                 "sha256:30a18bcb9ab75e485b4bf4e5d783dde165571e7e42c56dff47a2d2c5345183a4"
             ]
         },
         "x86_64": {
             "url": [
-                "https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0-macos-x86_64.tar.gz",
+                "https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-macos-x86_64.tar.gz",
                 "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.14.10+20261026-x86_64-apple-darwin-install_only.tar.gz"
             ],
             "hash": [
-                "sha256:ddb15676f52c0b9615fdf6dc11305eac633dbeb0965c3b55a95f68a2864aae14",
+                "sha256:456420ec5b18c4ebb2b39d29d62623f5653f94f49ecda797223e0ea5f999ffef",
                 "sha256:01cedae5d4a66ac570e13cb35fa570d0e79ba8e9affd4518a5d85b6c2b98ff10"
             ]
         }
