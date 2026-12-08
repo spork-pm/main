@@ -1,0 +1,29 @@
+{
+    "version": "1.4.5",
+    "homepage": "https://bun.sh/",
+    "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager -- all in one",
+    "architecture": {
+        "arm64": {
+            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-aarch64.zip",
+            "hash": "sha256:b5d6bc2e13caf14e57c89661e89efd073ff16165b41bfe43882616410609cd10",
+            "extract_dir": "bun-darwin-aarch64"
+        },
+        "x86_64": {
+            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-x64.zip",
+            "hash": "sha256:a4972e778cce4b6a194d7d289f326aa61576d71d80b7a53e9da2f3739566e5fd",
+            "extract_dir": "bun-darwin-x64"
+        }
+    },
+    "bin": "bun",
+    "checkver": {
+        "github": "oven-sh/bun"
+    },
+    "autoupdate": {
+        "arm64": {
+            "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-darwin-aarch64.zip"
+        },
+        "x86_64": {
+            "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-darwin-x64.zip"
+        }
+    }
+}
