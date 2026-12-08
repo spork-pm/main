@@ -19,11 +19,13 @@
         "github": "oven-sh/bun"
     },
     "autoupdate": {
-        "arm64": {
-            "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-darwin-aarch64.zip"
-        },
-        "x86_64": {
-            "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-darwin-x64.zip"
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-darwin-aarch64.zip"
+            },
+            "x86_64": {
+                "url": "https://github.com/oven-sh/bun/releases/download/bun-v$version/bun-darwin-x64.zip"
+            }
         }
     }
 }
