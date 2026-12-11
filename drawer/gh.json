@@ -1,18 +1,18 @@
 {
-    "version": "2.106.1",
+    "version": "2.107.0",
     "description": "GitHub's official command-line tool",
     "homepage": "https://cli.github.com",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_macOS_arm64.zip",
-            "hash": "sha256:629e8b6ea3d0e915091e65ef6477515c839885eba7c188383dc8773702c746d1",
-            "extract_dir": "gh_2.106.1_macOS_arm64"
+            "url": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_macOS_arm64.zip",
+            "hash": "sha256:91e143fc21df77ec3130b7e68711f71075dd6aae330296f25fc8819a2f574fbe",
+            "extract_dir": "gh_2.107.0_macOS_arm64"
         },
         "x86_64": {
-            "url": "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_macOS_amd64.zip",
-            "hash": "sha256:58e9120d5a62718d5e9f467478e58177fe27a5764c421181742bcd10d961a5ba",
-            "extract_dir": "gh_2.106.1_macOS_amd64"
+            "url": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_macOS_amd64.zip",
+            "hash": "sha256:fdaeb8bc75e2af94ef5beb57723c9d7521e546070479dffa370f98de95f006be",
+            "extract_dir": "gh_2.107.0_macOS_amd64"
         }
     },
     "bin": "bin/gh",
