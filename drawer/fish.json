@@ -1,0 +1,15 @@
+{
+    "version": "4.9.3",
+    "homepage": "https://fishshell.com/",
+    "license": ["GPL-2.0-only", "PSF-2.0", "MIT", "LGPL-2.0"],
+    "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.pkg",
+    "hash": "sha256:fb489929e25e66b8c026a1da8935f68f828134e115a1706f360ed73149b843a9",
+    "extract_dir": "usr/local",
+    "bin": "bin/fish",
+    "checkver": {
+        "github": "fish-shell/fish-shell"
+    },
+    "autoupdate": {
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/$version/fish-$version.pkg"
+    }
+}
