@@ -1,16 +1,16 @@
 {
-    "version": "2.56.1",
+    "version": "2.56.1-1",
     "description": "A free and open source distributed version control system",
     "homepage": "https://git-scm.com",
     "license": "GPL-2.0-only",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/desktop/dugite-native/releases/download/v2.56.1/dugite-native-v2.56.1-238326e-macOS-arm64.tar.gz",
-            "hash": "sha256:a882ec6882416b57d212a22bac845ae27944f96cf73453a864f6a12c17863a79"
+            "url": "https://github.com/desktop/dugite-native/releases/download/v2.56.1-1/dugite-native-v2.56.1-43cd244-macOS-arm64.tar.gz",
+            "hash": "sha256:50d3cc0c2370304a137f52083912607b458fd05b2e1fed323379a8d264b5582a"
         },
         "x86_64": {
-            "url": "https://github.com/desktop/dugite-native/releases/download/v2.56.1/dugite-native-v2.56.1-238326e-macOS-x64.tar.gz",
-            "hash": "sha256:3fdb0c2f102fe0273d64b5d5fb77315c19f2b4648a154593723cb9ed98f2bc7d"
+            "url": "https://github.com/desktop/dugite-native/releases/download/v2.56.1-1/dugite-native-v2.56.1-43cd244-macOS-x64.tar.gz",
+            "hash": "sha256:4522e2bdcc52c8f205f5fe561d337a24fa0a16d190ac47eb85fcc09a5fdb9da4"
         }
     },
     "pre_install": [
