@@ -1,18 +1,18 @@
 {
-    "version": "1.1.24",
+    "version": "1.1.26",
     "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
     "homepage": "https://www.llmfit.org/",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.24/llmfit-v1.1.24-aarch64-apple-darwin.tar.gz",
-            "hash": "sha256:70b42208f467db40dbd60a73f7a37fc0fcef9d15133f3566bea8f7a54e0e0232",
-            "extract_dir": "llmfit-v1.1.24-aarch64-apple-darwin"
+            "url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-aarch64-apple-darwin.tar.gz",
+            "hash": "sha256:e3c46da804ea4abed70258651a4389daea526a428e9f99a843c0192f78111151",
+            "extract_dir": "llmfit-v1.1.26-aarch64-apple-darwin"
         },
         "x86_64": {
-            "url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.24/llmfit-v1.1.24-x86_64-apple-darwin.tar.gz",
-            "hash": "sha256:117edce05bf01ec80a84e038b68db35195fa421a6f66fe086019dca8df3f046e",
-            "extract_dir": "llmfit-v1.1.24-x86_64-apple-darwin"
+            "url": "https://github.com/AlexsJones/llmfit/releases/download/v1.1.26/llmfit-v1.1.26-x86_64-apple-darwin.tar.gz",
+            "hash": "sha256:bcd69998fb67b4c64df4ad31a26c7a29b0539581ead290debb6af42cea98354f",
+            "extract_dir": "llmfit-v1.1.26-x86_64-apple-darwin"
         }
     },
     "bin": "llmfit",
