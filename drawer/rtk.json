@@ -1,16 +1,16 @@
 {
-    "version": "1.3.0",
+    "version": "1.4.0",
     "description": "A CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. (aka Rust Token Killer)",
     "homepage": "https://www.rtk-ai.app",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-aarch64-apple-darwin.tar.gz",
-            "hash": "sha256:a6c8188d84e0f412418748febb2fe9ae819bf79974d7822384b072a7f9de10fc"
+            "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-aarch64-apple-darwin.tar.gz",
+            "hash": "sha256:a8914701b8b7406924b48f2427e819c79fc6e0a56c7f4ef871301cf4fe1b56cc"
         },
         "x86_64": {
-            "url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-x86_64-apple-darwin.tar.gz",
-            "hash": "sha256:ba587b28643cdb883985b9546a8c919ca115f443c18d423549276f3211ae9fcb"
+            "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-x86_64-apple-darwin.tar.gz",
+            "hash": "sha256:30c5fb9f9a72008fc0b66788035157cce4d8ff27e8d48bc52ce135fdcc5a615e"
         }
     },
     "bin": "rtk",
