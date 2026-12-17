@@ -1,16 +1,16 @@
 {
-    "version": "1.37.4",
+    "version": "1.38.0",
     "description": "Control the Kubernetes cluster manager",
     "homepage": "https://kubernetes.io/docs/reference/kubectl/",
     "license": "Apache-2.0",
     "architecture": {
         "arm64": {
-            "url": "https://dl.k8s.io/release/v1.37.4/bin/darwin/arm64/kubectl",
-            "hash": "sha256:8d1fa50cc2f7d4bce004a0fd91c3e4d25cb4f8af4ba72c0ca2f6087c594b4e70"
+            "url": "https://dl.k8s.io/release/v1.38.0/bin/darwin/arm64/kubectl",
+            "hash": "sha256:6a684d35df8804a63611144380b918cbcc0874a316f0c41917fbb1c167b2b978"
         },
         "x86_64": {
-            "url": "https://dl.k8s.io/release/v1.37.4/bin/darwin/amd64/kubectl",
-            "hash": "sha256:c05ca5243893c412800aae8f5fbec76408775bc4df5bff20c0d174cc8a51f410"
+            "url": "https://dl.k8s.io/release/v1.38.0/bin/darwin/amd64/kubectl",
+            "hash": "sha256:6794699814a5bb1f461b8ce06b6c4edde128273810d683032be8a2a752496f68"
         }
     },
     "bin": "kubectl",
