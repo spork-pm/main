@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "arm64": {
-                "url": "https://github.com/twpayne/chezmoi/releases/v$version/download/chezmoi_$version_darwin_arm64.tar.gz"
+                "url": "https://github.com/twpayne/chezmoi/releases/download/v$version/chezmoi_$version_darwin_arm64.tar.gz"
             },
             "x86_64": {
-                "url": "https://github.com/twpayne/chezmoi/releases/v$version/download/chezmoi_$version_darwin_amd64.tar.gz"
+                "url": "https://github.com/twpayne/chezmoi/releases/download/v$version/chezmoi_$version_darwin_amd64.tar.gz"
             }
         }
     }
