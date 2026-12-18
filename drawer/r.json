@@ -5,21 +5,29 @@
     "license": "GPL-2.0-or-later",
     "architecture": {
         "arm64": {
-            "url": "https://pbil.univ-lyon1.fr/CRAN/bin/macosx/sonoma-arm64/base/R-4.6.2-arm64.pkg",
-            "hash": "sha256:a678b4db1fcd71b1b1cc58edcfa4a8d36ee012a02659dde9eab9366e93571157",
-            "bin": [
-                "R.framework/R"
-            ]
+            "url": "https://github.com/portable-r/portable-r-macos/releases/download/v4.6.2/portable-r-4.6.2-macos-arm64.tar.gz",
+            "hash": "sha256:4a76dce0882e9ac0fd0f98bffba86a9b7fbc072df52aa3a58303ca33019b0298",
+            "extract_dir": "portable-r-4.6.2-macos-arm64"
+        },
+        "x86_64": {
+            "url": "https://github.com/portable-r/portable-r-macos/releases/download/v4.6.2/portable-r-4.6.2-macos-x86_64.tar.gz",
+            "hash": "sha256:08dd74241da369a4e6409164750ce32c60a769f807f3f97b5b909e52df7ceef2",
+            "extract_dir": "portable-r-4.6.2-macos-x86_64"
         }
     },
+    "env_add_path": "$dir/bin",
     "checkver": {
-        "url": "https://pbil.univ-lyon1.fr/CRAN/bin/macosx/",
-        "regex": "R-([\\d.]+)"
+        "github": "portable-r/portable-r-macos"
     },
     "autoupdate": {
         "architecture": {
             "arm64": {
-                "url": "https://pbil.univ-lyon1.fr/CRAN/bin/macosx/sonoma-arm64/base/R-$version-arm64.pkg"
+                "url": "https://github.com/portable-r/portable-r-macos/releases/download/v$version/portable-r-$version-macos-arm64.tar.gz",
+                "extract_dir": "portable-r-$version-macos-arm64"
+            },
+            "x86_64": {
+                "url": "https://github.com/portable-r/portable-r-macos/releases/download/v$version/portable-r-$version-macos-x86_64.tar.gz",
+                "extract_dir": "portable-r-$version-macos-x86_64"
             }
         }
     }
