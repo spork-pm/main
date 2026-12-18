@@ -1,0 +1,34 @@
+{
+    "version": "4.6.2",
+    "description": "A free software environment for statistical computing and graphics.",
+    "homepage": "https://www.r-project.org",
+    "license": "GPL-2.0-or-later",
+    "architecture": {
+        "arm64": {
+            "url": "https://github.com/portable-r/portable-r-macos/releases/download/v4.6.2/portable-r-4.6.2-macos-arm64.tar.gz",
+            "hash": "sha256:4a76dce0882e9ac0fd0f98bffba86a9b7fbc072df52aa3a58303ca33019b0298",
+            "extract_dir": "portable-r-4.6.2-macos-arm64"
+        },
+        "x86_64": {
+            "url": "https://github.com/portable-r/portable-r-macos/releases/download/v4.6.2/portable-r-4.6.2-macos-x86_64.tar.gz",
+            "hash": "sha256:08dd74241da369a4e6409164750ce32c60a769f807f3f97b5b909e52df7ceef2",
+            "extract_dir": "portable-r-4.6.2-macos-x86_64"
+        }
+    },
+    "env_add_path": "$dir/bin",
+    "checkver": {
+        "github": "portable-r/portable-r-macos"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/portable-r/portable-r-macos/releases/download/v$version/portable-r-$version-macos-arm64.tar.gz",
+                "extract_dir": "portable-r-$version-macos-arm64"
+            },
+            "x86_64": {
+                "url": "https://github.com/portable-r/portable-r-macos/releases/download/v$version/portable-r-$version-macos-x86_64.tar.gz",
+                "extract_dir": "portable-r-$version-macos-x86_64"
+            }
+        }
+    }
+}
