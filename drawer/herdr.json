@@ -20,10 +20,10 @@
     "autoupdate": {
         "architecture": {
             "arm64": {
-                "url": "https://github.com/herdrdev/herdr/releases/download/v$version/herdr-macos-aarch64"
+                "url": "https://github.com/herdrdev/herdr/releases/download/v$version/herdr-macos-aarch64#/herdr"
             },
             "x86_64": {
-                "url": "https://github.com/herdrdev/herdr/releases/download/v$version/herdr-macos-x86_64"
+                "url": "https://github.com/herdrdev/herdr/releases/download/v$version/herdr-macos-x86_64#/herdr"
             }
         }
     }
