@@ -1,16 +1,16 @@
 {
-    "version": "12.29.0",
+    "version": "12.30.1",
     "description": "Fast, disk space efficient package manager for JavaScript",
     "homepage": "https://pnpm.io/",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/pnpm/pnpm/releases/download/v12.29.0/pnpm-darwin-arm64.tar.gz",
-            "hash": "sha256:4718bb2908ac21ceab16abc4d9d075d9ef4c4998982e95b334846f9386381a52"
+            "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-darwin-arm64.tar.gz",
+            "hash": "sha256:b122680cd2a0c6278567d03318348d4bc7236f59d51b4e875ee433386a6df747"
         },
         "x86_64": {
-            "url": "https://github.com/pnpm/pnpm/releases/download/v12.29.0/pnpm-darwin-x64.tar.gz",
-            "hash": "sha256:432c7ca3b4b4789a176dd5760d881d45dc87fad1464eed3c838be2654c95dcb9"
+            "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-darwin-x64.tar.gz",
+            "hash": "sha256:5b56f33892e5d6434375d93cab0b010333f169f4379605541867fcaafb79240c"
         }
     },
     "bin": [
