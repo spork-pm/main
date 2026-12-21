@@ -1,12 +1,12 @@
 {
-    "version": "1.14.0.18819",
+    "version": "1.15.0.19232",
     "description": "Code quality and security for terminal workflows, scripts, and AI agents",
     "homepage": "https://www.sonarsource.com/sonarqube/cli/",
     "license": "Proprietary",
     "architecture": {
         "arm64": {
-            "url": "https://binaries.sonarsource.com/Distribution/sonarqube-cli/1.14.0.18819/macos/sonarqube-cli-1.14.0.18819-macos-arm64.bin#/sonarqube",
-            "hash": "sha256:f00425124606f6b4e8244d536e070f0bbcec1ec34c4c8660c7d29d1f3c2e627b"
+            "url": "https://binaries.sonarsource.com/Distribution/sonarqube-cli/1.15.0.19232/macos/sonarqube-cli-1.15.0.19232-macos-arm64.bin#/sonarqube",
+            "hash": "sha256:3cf43359725533fa4691f3af853db96206348253b1db488f03bdc2e7a7da4fa2"
         }
     },
     "bin": "sonarqube",
