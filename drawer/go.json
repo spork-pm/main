@@ -1,0 +1,37 @@
+{
+    "version": "1.27.5",
+    "description": "An open source programming language that makes it easy to build simple, reliable, and efficient software.",
+    "homepage": "https://go.dev",
+    "license": "BSD-3-Clause",
+    "architecture": {
+        "arm64": {
+            "url": "https://go.dev/dl/go1.27.5.darwin-arm64.pkg",
+            "hash": "sha256:43fef1a7f943c66f787a6faa68e63214c8b7005fe68545fc98316150dd1dc2f8"
+        },
+        "x86_64": {
+            "url": "https://go.dev/dl/go1.27.5.darwin-amd64.pkg",
+            "hash": "sha256:bbb08a92a0f2be55a7223c6bd6856f2ef08943259fbb3544220d8087c974d636"
+        }
+    },
+    "bin": [
+        "usr/local/go/bin/go",
+        "usr/local/go/bin/gofmt"
+    ],
+    "checkver": {
+        "url": "https://go.dev/dl/",
+        "regex": "go([\\d.]+)\\.windows-"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://dl.google.com/go/go$version.darwin-arm64.pkg"
+            },
+            "x86_64": {
+                "url": "https://dl.google.com/go/go$version.darwin-amd64.pkg"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
