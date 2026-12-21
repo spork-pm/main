@@ -1,10 +1,15 @@
 {
-    "version": "4.9.3",
+    "version": "4.10.0",
     "homepage": "https://fishshell.com/",
     "description": "The user-friendly command line shell",
-    "license": ["GPL-2.0-only", "PSF-2.0", "MIT", "LGPL-2.0"],
-    "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.pkg",
-    "hash": "sha256:fb489929e25e66b8c026a1da8935f68f828134e115a1706f360ed73149b843a9",
+    "license": [
+        "GPL-2.0-only",
+        "PSF-2.0",
+        "MIT",
+        "LGPL-2.0"
+    ],
+    "url": "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0.pkg",
+    "hash": "sha256:079c9d7b691e316472223af0be9cbb3916aea29d8edba3bdb8fda0f9f51fe21b",
     "extract_dir": "usr/local",
     "bin": "bin/fish",
     "checkver": {
