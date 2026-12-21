@@ -29,9 +29,6 @@
             "x86_64": {
                 "url": "https://go.dev/dl/go$version.darwin-amd64.pkg"
             }
-        },
-        "hash": {
-            "url": "$url.sha256"
         }
     }
 }
