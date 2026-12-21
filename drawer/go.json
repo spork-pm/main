@@ -24,10 +24,10 @@
     "autoupdate": {
         "architecture": {
             "arm64": {
-                "url": "https://dl.google.com/go/go$version.darwin-arm64.pkg"
+                "url": "https://go.dev/dl/go$version.darwin-arm64.pkg"
             },
             "x86_64": {
-                "url": "https://dl.google.com/go/go$version.darwin-amd64.pkg"
+                "url": "https://go.dev/dl/go$version.darwin-amd64.pkg"
             }
         },
         "hash": {
