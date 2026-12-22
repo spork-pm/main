@@ -1,0 +1,30 @@
+{
+    "version": "2.9.10",
+    "description": "A secure runtime for JavaScript and TypeScript",
+    "homepage": "https://deno.com",
+    "license": "MIT",
+    "architecture": {
+        "arm64": {
+            "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-apple-darwin.zip",
+            "hash": "sha256:ca251cc3a3e5372d6e3e45fe897f618b85b810996d23397d5c07c2581e7d0b85"
+        },
+        "x86_64": {
+            "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-apple-darwin.zip",
+            "hash": "sha256:23cf3f22b41bed39eb3b417f75420125241a6813f82d2e13c582b3d7da54f26c"
+        }
+    },
+    "bin": "deno",
+    "checkver": {
+        "github": "denoland/deno"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/denoland/deno/releases/download/v$version/deno-aarch64-apple-darwin.zip"
+            },
+            "x86_64": {
+                "url": "https://github.com/denoland/deno/releases/download/v$version/deno-x86_64-apple-darwin.zip"
+            }
+        }
+    }
+}
