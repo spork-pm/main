@@ -1,0 +1,30 @@
+{
+    "version": "3.6.7",
+    "description": "CLI for ArgoCD - declarative, GitOps continuous delivery tool for Kubernetes",
+    "homepage": "https://argo-cd.readthedocs.io",
+    "license": "Apache-2.0",
+    "architecture": {
+        "arm64": {
+            "url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-darwin-arm64#/argocd",
+            "hash": "sha256:168a58e90048f265b832d404e6fc892067279c8d7f163a8b28c6840bf3571404"
+        },
+        "x86_64": {
+            "url": "https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-darwin-amd64#/argocd",
+            "hash": "sha256:074d70b74141389e105e8a774273fd7e858ba1604ae6d4f8fe0bf730d6c05d47"
+        }
+    },
+    "bin": "argocd",
+    "checkver": {
+        "github": "argoproj/argo-cd"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/argoproj/argo-cd/releases/download/v$version/argocd-darwin-arm64#/argocd"
+            },
+            "x86_64": {
+                "url": "https://github.com/argoproj/argo-cd/releases/download/v$version/argocd-darwin-amd64#/argocd"
+            }
+        }
+    }
+}
