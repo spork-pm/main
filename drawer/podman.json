@@ -1,0 +1,24 @@
+{
+    "version": "6.2.1",
+    "homepage": "https://podman.io",
+    "description": "A tool for managing OCI containers and pods.",
+    "license": "Apache-2.0",
+    "architecture": {
+        "arm64": {
+            "url": "https://github.com/podman-container-tools/podman/releases/download/v6.2.1/podman-installer-macos-arm64.pkg",
+            "hash": "sha256:bb8983a683ba4ef09c5fc468dc25ac9e68e50caa614a7620a95fbd37d7fb7408",
+            "extract_dir": "podman"
+        }
+    },
+    "bin": "bin/podman",
+    "checkver": {
+        "github": "podman-container-tools/podman"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://github.com/podman-container-tools/podman/releases/download/v$version/podman-installer-macos-arm64.pkg"
+            }
+        }
+    }
+}
