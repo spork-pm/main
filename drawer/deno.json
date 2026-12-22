@@ -25,10 +25,6 @@
             "x86_64": {
                 "url": "https://github.com/denoland/deno/releases/download/v$version/deno-x86_64-apple-darwin.zip"
             }
-        },
-        "hash": {
-            "url": "$url.sha256sum",
-            "regex": "$sha256"
         }
     }
 }
