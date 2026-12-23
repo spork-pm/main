@@ -5,5 +5,22 @@
     "url": "https://www.python.org/ftp/python/3.15.3/python-3.15.3-macos11.pkg",
     "hash": "sha256:b3a4851cd0153c630116a22fd61ecf1821778960b518ac1a3c88e3e309c03b39",
     "license": "Python-2.0",
-    "bin": [["Versions/current/bin/python3"]]
+    "post_install": [
+        "mkdir -p ~/Library/Frameworks/Python.framework/Versions",
+        "ln -s $dir/Versions/3.15 ~/Library/Frameworks/Python.framework/Versions || true"
+    ],
+    "post_uninstall": [
+        "rm ~/Library/Frameworks/Python.framework/Versions/3.15"
+    ],
+    "env_add_path": "$dir/Versions/current/bin",
+    "env_set": {
+        "DYLD_FRAMEWORK_PATH": "$dir/../../../../Library/Frameworks"
+    },
+    "checkver": {
+        "url": "https://www.python.org/downloads/windows/",
+        "regex": "Latest Python 3 Release - Python ([\\d.]+)"
+    },
+    "autoupdate": {
+        "url": "https://www.python.org/ftp/python/$version/python-$version-macos11.pkg"
+    }
 }
