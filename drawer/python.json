@@ -17,7 +17,7 @@
         "DYLD_FRAMEWORK_PATH": "$dir/../../../../Library/Frameworks"
     },
     "checkver": {
-        "url": "https://www.python.org/downloads/windows/",
+        "url": "https://www.python.org/downloads/macos/",
         "regex": "Latest Python 3 Release - Python ([\\d.]+)"
     },
     "autoupdate": {
