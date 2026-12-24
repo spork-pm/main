@@ -1,5 +1,5 @@
 {
-    "version": "1.100.1",
+    "version": "1.101.0",
     "description": "A language empowering everyone to build reliable and efficient software. (MSVC toolchain)",
     "homepage": "https://www.rust-lang.org",
     "license": "MIT|Apache-2.0",
@@ -11,14 +11,14 @@
     ],
     "architecture": {
         "arm64": {
-            "url": "https://static.rust-lang.org/dist/rust-1.100.1-aarch64-apple-darwin.tar.xz",
-            "hash": "sha256:d3ef86b9c27587497485824d8d485146c6759041c6f343e81f962213b3ea6752",
-            "extract_dir": "rust-1.100.1-aarch64-apple-darwin"
+            "url": "https://static.rust-lang.org/dist/rust-1.101.0-aarch64-apple-darwin.tar.xz",
+            "hash": "sha256:c0fdffa51b000e7f7a4bb80d3d230a83cf2da4d7161793093d379fe8c1ec2a9e",
+            "extract_dir": "rust-1.101.0-aarch64-apple-darwin"
         },
         "x86_64": {
-            "url": "https://static.rust-lang.org/dist/rust-1.100.1-x86_64-apple-darwin.tar.xz",
-            "hash": "sha256:fcc73fde72f0b89120cf4a163cd0632da8c1b244a962af74c37ae7c330180de4",
-            "extract_dir": "rust-1.100.1-x86_64-apple-darwin"
+            "url": "https://static.rust-lang.org/dist/rust-1.101.0-x86_64-apple-darwin.tar.xz",
+            "hash": "sha256:279c17ca6467d205bac29a80c2fdb9d9bb70b72c8228fa81614700deae88c404",
+            "extract_dir": "rust-1.101.0-x86_64-apple-darwin"
         }
     },
     "bin": [
