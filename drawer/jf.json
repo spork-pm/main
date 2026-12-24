@@ -1,15 +1,15 @@
 {
-    "version": "2.138.1",
+    "version": "2.139.0",
     "description": "JFrog CLI",
     "homepage": "https://jfrog.com/getcli/",
     "architecture": {
         "arm64": {
-            "url": "https://releases.jfrog.io/artifactory/jfrog-cli/v2-jf/2.138.1/jfrog-cli-mac-arm64/jf",
-            "hash": "sha256:092b3fc7c3b67abaf0630161441cf855ed240764203cd58f8cff1b152672a1cb"
+            "url": "https://releases.jfrog.io/artifactory/jfrog-cli/v2-jf/2.139.0/jfrog-cli-mac-arm64/jf",
+            "hash": "sha256:3045a6416d3be0083d84fa306bcbb8ab3028c857d72b149409a51eb1b2d93fb1"
         },
         "x86_64": {
-            "url": "https://releases.jfrog.io/artifactory/jfrog-cli/v2-jf/2.138.1/jfrog-cli-mac-386/jf",
-            "hash": "sha256:c1796341a4067cfc8772c93f94d998843c96ae18f0316397b3d1be1a7eb9577a"
+            "url": "https://releases.jfrog.io/artifactory/jfrog-cli/v2-jf/2.139.0/jfrog-cli-mac-386/jf",
+            "hash": "sha256:ce061d0e7305ba836bdb35b1402b23e5085821e967dcfcbfb60beef0154dedb3"
         }
     },
     "bin": "jf",
