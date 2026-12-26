@@ -1,16 +1,16 @@
 {
-    "version": "0.76.0",
+    "version": "0.77.0",
     "description": "A command-line fuzzy finder",
     "homepage": "https://junegunn.github.io/fzf/",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_arm64.tar.gz",
-            "hash": "sha256:f081dc20c9f255b9ad1d4258f4b0cbb62a394783047202c0782f9c1497de1b0a"
+            "url": "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-darwin_arm64.tar.gz",
+            "hash": "sha256:f43e590fdba241a84b4414fce7d81dba0dce74fd03a4e58ce27f9598940d9483"
         },
         "x86_64": {
-            "url": "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_amd64.tar.gz",
-            "hash": "sha256:bd9bda839b8c317845f3e1175cf061ec5c2ddf20a29211b3785a866538814bba"
+            "url": "https://github.com/junegunn/fzf/releases/download/v0.77.0/fzf-0.77.0-darwin_amd64.tar.gz",
+            "hash": "sha256:92b032c369b1170cb11bb6794b22587c5b5f9526b199d61c03f64738cf393a46"
         }
     },
     "bin": "fzf",
