@@ -1,16 +1,16 @@
 {
-    "version": "2.75.0",
+    "version": "2.75.1",
     "description": "A tool for managing your dotfiles across multiple machines",
     "homepage": "https://www.chezmoi.io/",
     "license": "MIT",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_darwin_arm64.tar.gz",
-            "hash": "sha256:685845cb4018e9c99c6ab3aa8d14bef095f2d3eef74daf18bf88001bd69de013"
+            "url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_darwin_arm64.tar.gz",
+            "hash": "sha256:11f3ba2fadba9165a75e864e6410d503df5416a1a499fd18223e7c6d19613b0e"
         },
         "x86_64": {
-            "url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_darwin_amd64.tar.gz",
-            "hash": "sha256:a18794438c8ab013783aeaab29fe88469829afbb87ac8ce83afd4bd53cfa37f1"
+            "url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.1/chezmoi_2.75.1_darwin_amd64.tar.gz",
+            "hash": "sha256:20a1ae3a11dc49f02c286eec2485fc3ceb0a14811bf1c27ec776dd5477c712fd"
         }
     },
     "bin": "chezmoi",
