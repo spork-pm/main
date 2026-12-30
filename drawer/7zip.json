@@ -1,5 +1,5 @@
 {
-    "version": "26.06",
+    "version": "26.07",
     "description": "A multi-format file archiver with high compression ratios (CLI version)",
     "homepage": "https://www.7-zip.org",
     "license": {
@@ -9,12 +9,12 @@
     "notes": "This package provides the official 7zz command-line tool",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-mac.tar.xz",
-            "hash": "sha256:b6f17920b4240940461dac8ef4009891881ac44d2a5ead625ede2ec8472185dd"
+            "url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-mac.tar.xz",
+            "hash": "sha256:c3278c141c50d4dbd3a6e884a88ef25802f1b64bdbdd49ee1525c180c58cf400"
         },
         "x86_64": {
-            "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-mac-x64.tar.xz",
-            "hash": "sha256:3af68b124052da7fc2a246c96b0bea6a68bfee389baa788f4cead1a133445586"
+            "url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-mac-x64.tar.xz",
+            "hash": "sha256:83490a0d33191e104116c885673b9f1174e78884e70d981dbdc513e027dac359"
         }
     },
     "bin": "7zz",
