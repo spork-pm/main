@@ -1,16 +1,16 @@
 {
-    "version": "1.28.1",
+    "version": "1.28.2",
     "description": "The minimal, blazing fast, and extremely customizable prompt for any shell",
     "homepage": "https://starship.rs",
     "license": "ISC",
     "architecture": {
         "arm64": {
-            "url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-apple-darwin.tar.gz",
-            "hash": "sha256:96fa6d873e164a4a426bdf4189858c6b8ccf7d29375ca2f5b2e6f8082509c8e5"
+            "url": "https://github.com/starship/starship/releases/download/v1.28.2/starship-aarch64-apple-darwin.tar.gz",
+            "hash": "sha256:418f2034a2e2ffd9d0c32f43ac22ea30f7259ca3b45e50fa6f56f7eacea4fb2a"
         },
         "x86_64": {
-            "url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-apple-darwin.tar.gz",
-            "hash": "sha256:d889ede64e6adfc030c3c096ba876f36ac2f9ccbf65e77a97541720ebb300f7e"
+            "url": "https://github.com/starship/starship/releases/download/v1.28.2/starship-x86_64-apple-darwin.tar.gz",
+            "hash": "sha256:00723cdcff66d3c1ac6328848b7a1b56c2a6efbfc4adae9878a1425c9dac6709"
         }
     },
     "bin": "starship",
